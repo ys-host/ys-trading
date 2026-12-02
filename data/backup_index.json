@@ -1,6 +1,16 @@
 {
   "backups": [
     {
+      "date": "2026-12-02",
+      "is_trading_day": true,
+      "scan_runs": 0,
+      "unique_stocks_s1": 0,
+      "unique_stocks_s2": 0,
+      "trades_today": 0,
+      "day_pnl": 0,
+      "backed_up_at": "2026-12-02T13:37:40.559898+05:30"
+    },
+    {
       "date": "2026-12-01",
       "is_trading_day": true,
       "scan_runs": 0,
@@ -889,18 +899,8 @@
       "trades_today": 0,
       "day_pnl": 0,
       "backed_up_at": "2026-07-23T17:38:50.078533+05:30"
-    },
-    {
-      "date": "2026-07-22",
-      "is_trading_day": true,
-      "scan_runs": 0,
-      "unique_stocks_s1": 0,
-      "unique_stocks_s2": 0,
-      "trades_today": 0,
-      "day_pnl": 0,
-      "backed_up_at": "2026-07-22T17:40:46.491658+05:30"
     }
   ],
-  "last_updated": "2026-12-01T05:00:34.670027+05:30",
+  "last_updated": "2026-12-02T13:37:40.559920+05:30",
   "total_backups": 91
 }
